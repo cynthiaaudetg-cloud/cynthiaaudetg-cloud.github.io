@@ -2434,18 +2434,27 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">61</span> affiches</div>
+  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">62</span> affiches</div>
   <p class="intro">Revois toutes les affiches! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici toutes celles déjà publiées, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 61 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 62 Sokal</span>
     </button>
   </div>
 
   <div class="sokal-liste" id="sokalListe" hidden>
 
   <div class="sokal-grille" id="sokalGrille">
+
+    <article class="sokal-carte" data-type="jour">
+      <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☀️ Sokal du jour</span><video src="sokals/video-levres-angle-v9-tattoo-identique-2026-11-27-web.mp4" poster="sokals/affiche-levres-perception-2026-10-25.jpg" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Les lèvres à cet angle-là"></video></div>
+      <div class="sokal-info">
+        <h3 class="sokal-titre">Les lèvres à cet angle-là</h3>
+        <p class="sokal-date">Publié le 30 novembre 2026</p>
+      </div>
+    </article>
+
 
     <article class="sokal-carte" data-type="matin">
       <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="sokals/video-licorne-fesse-v3-methode-jumelles-2026-11-27.mp4" poster="sokals/affiche-licorne-sur-la-fesse-2026-11-10.jpg" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Une licorne sur la fesse"></video></div>
@@ -3656,7 +3665,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 61 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 62 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
