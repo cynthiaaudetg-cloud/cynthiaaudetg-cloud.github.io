@@ -2434,18 +2434,27 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">64</span> affiches</div>
+  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">65</span> affiches</div>
   <p class="intro">Revois toutes les affiches! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici toutes celles déjà publiées, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 64 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 65 Sokal</span>
     </button>
   </div>
 
   <div class="sokal-liste" id="sokalListe" hidden>
 
   <div class="sokal-grille" id="sokalGrille">
+
+    <article class="sokal-carte" data-type="matin">
+      <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="sokals/video-bouton-arreter-tattoo-v3-bouton-a-cote-2026-11-27-web.mp4" poster="sokals/affiche-bouton-arreter-tattoo-2026-11-17.jpg" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le bouton pour arrêter le tattoo"></video></div>
+      <div class="sokal-info">
+        <h3 class="sokal-titre">Le bouton pour arrêter le tattoo</h3>
+        <p class="sokal-date">Publié le 3 décembre 2026</p>
+      </div>
+    </article>
+
 
     <article class="sokal-carte" data-type="soir">
       <div class="sokal-media"><span class="sokal-badge sokal-badge-soir">🌙 Sokal du soir</span><video src="sokals/video-shrek-ventre-v8-finale-2026-11-28.mp4" poster="sokals/affiche-shrek-nombril-cerise-gateau-2026-11-17.jpg" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Shrek sur le ventre"></video></div>
@@ -3681,7 +3690,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 64 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 65 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
