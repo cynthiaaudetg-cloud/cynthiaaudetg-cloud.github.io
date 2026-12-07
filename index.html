@@ -2434,12 +2434,12 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">72</span> affiches</div>
+  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">73</span> affiches</div>
   <p class="intro">Revois toutes les affiches! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici toutes celles déjà publiées, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 72 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 73 Sokal</span>
     </button>
   </div>
 
@@ -2447,6 +2447,13 @@ function copierLien(){
 
   <div class="sokal-grille" id="sokalGrille">
 
+    <article class="sokal-carte" data-type="soir">
+      <div class="sokal-media"><span class="sokal-badge sokal-badge-soir">🌙 Sokal du soir</span><video src="video-tatouage-invisible-v2-2026-12-05-web.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le tatouage invisible"></video></div>
+      <div class="sokal-info">
+        <h3 class="sokal-titre">Le tatouage invisible</h3>
+        <p class="sokal-date">Publié le 7 décembre 2026</p>
+      </div>
+    </article>
     <article class="sokal-carte" data-type="matin">
       <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="video-tatoueur-pense-v2-2026-12-04.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le tatoueur pense!"></video></div>
       <div class="sokal-info">
@@ -3746,7 +3753,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 72 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 73 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
