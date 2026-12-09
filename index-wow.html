@@ -2422,18 +2422,28 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">75</span> affiches</div>
+  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">76</span> affiches</div>
   <p class="intro">Revois toutes les affiches! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici toutes celles déjà publiées, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 75 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 76 Sokal</span>
     </button>
   </div>
 
   <div class="sokal-liste" id="sokalListe" hidden>
 
   <div class="sokal-grille" id="sokalGrille">
+
+      <article class="sokal-carte" data-type="matin">
+        <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="video-evolution-tatoueuse-v2-2026-12-05-web.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="L'évolution d'une tatoueuse"></video></div>
+      <div class="sokal-info">
+        <h3 class="sokal-titre">L'évolution d'une tatoueuse</h3>
+        <p class="sokal-date">Publié le 9 décembre 2026</p>
+        <p class="sokal-texte">☕ LE SOKAL DU MATIN ☕ L'ÉVOLUTION D'UNE TATOUEUSE 😂 8h00 : pleine d'énergie! Méchant beau projet de prévu aujourd'hui, yessss! 12h00 : focus mode activé! Chuuut... ne bouge surtout pas! 17h00 : mode survie, pas dîné, pas pissé, mais ça avance! 21h00 : version finale, complètement brûlée de la journée... mais le cœur plein! Tattoos ✓ Clients ✓ Stencils ✓ Ménage ✓ Répondre ✓ Soupers ✓ Gosses ✓ Et demain... on recommence! C'est ça, une journée dans la peau d'une tatoueuse! Ceci reste de l'humour, gang 😂 avec des petits points véridiques ! Tu en as manqué un ? Tous les Sokals sont sur notre site : https://cynthiaaudetg-cloud.github.io #SokalDuMatin #MamanSokal #SokalTattoo #TattooQuebec</p>
+        <span class="sokal-humour">Humour — Sokal du matin</span>
+      </div>
+    </article>
 
           <article class="sokal-carte" data-type="soir">
                     <div class="sokal-media"><span class="sokal-badge sokal-badge-soir">🌙 Sokal du soir</span><video src="video-agence-rencontres-v3-2026-12-04.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Agence de rencontres — v3"></video></div>
@@ -3757,7 +3767,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 75 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 76 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
