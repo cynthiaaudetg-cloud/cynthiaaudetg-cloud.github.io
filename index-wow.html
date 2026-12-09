@@ -2422,12 +2422,12 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">74</span> affiches</div>
+  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">75</span> affiches</div>
   <p class="intro">Revois toutes les affiches! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici toutes celles déjà publiées, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 74 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 75 Sokal</span>
     </button>
   </div>
 
@@ -2435,6 +2435,15 @@ function copierLien(){
 
   <div class="sokal-grille" id="sokalGrille">
 
+          <article class="sokal-carte" data-type="soir">
+                    <div class="sokal-media"><span class="sokal-badge sokal-badge-soir">🌙 Sokal du soir</span><video src="video-agence-rencontres-v3-2026-12-04.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Agence de rencontres — v3"></video></div>
+                    <div class="sokal-info">
+                                <h3 class="sokal-titre">Agence de rencontres — v3</h3>
+                                <p class="sokal-date">Publié le 8 décembre 2026</p>
+                                <p class="sokal-texte">🌙 LE SOKAL DU SOIR 🌙 CE QUE CERTAINS CLIENTS PENSENT QUE J'OFFRE COMME SERVICES… 😂 Massage inclus pendant le tattoo?! Forfait couple avec options « très rapprochées »?! Séance VIP à deux ou plus?! Tattoo + calins illimités?! Service après-vente avec « soulagement de tension »?! Thérapie de couple (incluse)?! Y'a-tu un rabais si ça fait que MON/MA partenaire devient JALOUX(SE)?! LE SAVIEZ-VOUS?! J'ai déjà (sans le vouloir!) causé une SÉPARATION… entre deux femmes! Juste à cause de la JALOUSIE pendant un tattoo! MAIS… PETIT RAPPEL : On tatoue, on jase, on rit, on crée de beaux projets… Pis oui, on a une chimie de FEU dans le studio… mais sachez-le : Je suis tatoueuse, pas une agence de rencontres! Je suis tatoueuse, pas une agence de rencontres… quoique, vu que j'ai déjà causé une séparation sans le vouloir, je devrais peut-être charger des frais de consultation! Ceci reste de l'humour, gang 😂 avec des petits points véridiques ! Tu en as manqué un ? Tous les Sokals sont sur notre site : https://cynthiaaudetg-cloud.github.io #SokalDuSoir #MamanSokal #SokalTattoo #TattooQuebec</p>
+                                <span class="sokal-humour">Humour — Sokal du soir</span>
+                    </div>
+          </article>
     <article class="sokal-carte" data-type="matin">
       <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="video-revolte-tatouages-v3-2026-12-04-web.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="La révolte des tatouages"></video></div>
       <div class="sokal-info">
@@ -3748,7 +3757,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 74 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 75 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
