@@ -2422,12 +2422,12 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">78</span> affiches</div>
+  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">79</span> affiches</div>
   <p class="intro">Revois toutes les affiches! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici toutes celles déjà publiées, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 78 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 79 Sokal</span>
     </button>
   </div>
 
@@ -2435,7 +2435,17 @@ function copierLien(){
 
   <div class="sokal-grille" id="sokalGrille">
 
-      <article class="sokal-carte" data-type="matin">
+            <article class="sokal-carte" data-type="soir">
+        <div class="sokal-media"><span class="sokal-badge sokal-badge-soir">🌙 Sokal du soir</span><video src="video-seducteur-visa-soir-v1-2026-12-10.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le séducteur Visa"></video></div>
+      <div class="sokal-info">
+        <h3 class="sokal-titre">Le séducteur Visa</h3>
+        <p class="sokal-date">Publié le 10 décembre 2026</p>
+        <p class="sokal-texte">🌙 LE SOKAL DU SOIR 🌙 Le séducteur Visa du soir 😂 « Je veux un tatouage qui va attirer les femmes! » Toi, tu te ferais tatouer quoi pour séduire? Raconte-moi en commentaire. Ceci reste de l'humour, gang 😂 avec des petits points véridiques ! 🎨 Mon portfolio : https://cynthiaaudetg-cloud.github.io/ #SokalDuSoir #MamanSokal</p>
+        <span class="sokal-humour">Humour — Sokal du soir</span>
+      </div>
+    </article>
+
+<article class="sokal-carte" data-type="matin">
         <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="video-tatoueur-pense-partie1-v2-2026-12-04.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le tatoueur pense! — Partie 1"></video></div>
       <div class="sokal-info">
         <h3 class="sokal-titre">Le tatoueur pense! — Partie 1</h3>
@@ -3788,7 +3798,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 78 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 79 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
