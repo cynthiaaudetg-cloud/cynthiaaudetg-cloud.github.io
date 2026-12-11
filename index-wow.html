@@ -2422,12 +2422,12 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">79</span> affiches</div>
+  <div class="compteur-flashs" aria-label="Nombre d'affiches Sokal publiées">✨ <span class="chiffre" id="sokalCompteurNombre">80</span> affiches</div>
   <p class="intro">Revois toutes les affiches! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici toutes celles déjà publiées, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 79 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 80 Sokal</span>
     </button>
   </div>
 
@@ -2435,7 +2435,17 @@ function copierLien(){
 
   <div class="sokal-grille" id="sokalGrille">
 
-            <article class="sokal-carte" data-type="soir">
+            <article class="sokal-carte" data-type="matin">
+        <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="video-tatoueur-pense-partie3-v2-2026-12-04.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le tatoueur pense! — Partie 3"></video></div>
+      <div class="sokal-info">
+        <h3 class="sokal-titre">Le tatoueur pense! — Partie 3</h3>
+        <p class="sokal-date">Publié le 11 décembre 2026</p>
+        <p class="sokal-texte">☕ LE SOKAL DU MATIN ☕ LE TATOUEUR PENSE! 😂 Partie 3 de 3, la finale! Ce qu'il ne dit pas tout haut… mais qu'on devine très bien! « J'ai vu ton design sur Google Images. Tout le monde l'a vu. » « Non, l'alcool la veille c'était pas une bonne idée. Oui, ça saigne plus. » « Si tu t'évanouis, je finis quand même. » « J'adore quand tu m'expliques ma job après mes 3 ans d'expérience. » « Tu veux un lion avec des ailes et ta grand-mère en arrière-plan? Ok… » « Arrête d'être gêné, j'ai tout vu, je suis tatoueuse! » Bref… on pense tous à ça! T'inquiète pas! Maman Sokal ne juge pas! TATTOO = toujours une aventure! Ceci reste de l'humour, gang 😂 avec des petits points véridiques ! Tu en as manqué un ? Tous les Sokals sont sur notre site : https://cynthiaaudetg-cloud.github.io #SokalDuMatin #MamanSokal #SokalTattoo #TattooQuebec</p>
+        <span class="sokal-humour">Humour — Sokal du matin</span>
+      </div>
+    </article>
+
+<article class="sokal-carte" data-type="soir">
         <div class="sokal-media"><span class="sokal-badge sokal-badge-soir">🌙 Sokal du soir</span><video src="video-seducteur-visa-soir-v1-2026-12-10.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le séducteur Visa"></video></div>
       <div class="sokal-info">
         <h3 class="sokal-titre">Le séducteur Visa</h3>
@@ -3798,7 +3808,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 79 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 80 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
