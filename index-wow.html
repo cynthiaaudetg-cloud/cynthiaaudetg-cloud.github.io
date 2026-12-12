@@ -2423,18 +2423,28 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre de Sokal publiés">✨ <span class="chiffre" id="sokalCompteurNombre">81</span> Sokal</div>
+  <div class="compteur-flashs" aria-label="Nombre de Sokal publiés">✨ <span class="chiffre" id="sokalCompteurNombre">82</span> Sokal</div>
   <p class="intro">Revois tous les Sokal ! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici tous ceux déjà publiés, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 81 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 82 Sokal</span>
     </button>
   </div>
 
   <div class="sokal-liste" id="sokalListe" hidden>
 
   <div class="sokal-grille" id="sokalGrille">
+
+            <article class="sokal-carte" data-type="matin">
+        <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="video-client-pense-partie2-v5-2026-12-05.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le client pense! — Partie 2"></video></div>
+      <div class="sokal-info">
+        <h3 class="sokal-titre">Le client pense! — Partie 2</h3>
+        <p class="sokal-date">Publié le 12 décembre 2026</p>
+        <p class="sokal-texte">☕ LE SOKAL DU MATIN ☕ LE CLIENT PENSE! 😂 Partie 2 de 3! Ce qu'il ne dit pas tout haut… mais qu'on devine très bien! « J'ai l'air calme, mais en réalité, mon cœur bat à 1000 à l'heure ! » « Elle est tellement concentrée que je n'ose même pas lui parler et à peine respirer. » « Ah merde, j'ai oublié de mettre du déo... j'espère que je ne pue pas ! » « Je n'ai pas dormi de la nuit à cause de l'excitation... et un peu de stress ! » « J'ai chaud, j'ai froid, je suis nerveux(se), et je transpire en même temps ! » « Je pense à tout ce que je pourrais me faire tatouer ensuite... » Ne t'inquiète pas, tu peux tout dire à maman, sois à l'aise en tout temps. Bref… on pense tous à ça! T'inquiète pas! Maman Sokal ne juge pas! Ceci reste de l'humour, gang 😂 avec des petits points véridiques ! Tu en as manqué un ? Tous les Sokals sont sur notre site : https://cynthiaaudetg-cloud.github.io #SokalDuMatin #MamanSokal #SokalTattoo #TattooQuebec</p>
+        <span class="sokal-humour">Humour — Sokal du matin</span>
+      </div>
+    </article>
 
             <article class="sokal-carte" data-type="soir">
         <div class="sokal-media"><span class="sokal-badge sokal-badge-soir">🌙 Sokal du soir</span><video src="video-client-pense-partie1-v2-2026-12-04.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le client pense! — Partie 1"></video></div>
@@ -3819,7 +3829,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 81 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 82 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
