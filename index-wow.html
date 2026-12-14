@@ -97,6 +97,18 @@
   nav .links{display:flex;gap:18px;flex-wrap:wrap;}
   nav a{color:var(--gris);text-decoration:none;font-size:.85rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;}
   nav a:hover{color:var(--rouge-clair);}
+  nav a.nav-sokal-jour{
+    display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+    padding:7px 16px 8px;border-radius:999px;color:#fff;text-align:center;line-height:1.15;
+    background:linear-gradient(90deg,#ff0a16,#00b4ff);background-size:180% 100%;
+    box-shadow:0 0 14px rgba(255,10,22,.55),0 0 22px rgba(0,180,255,.45);
+    border:1px solid rgba(255,255,255,.35);
+    transition:transform .25s,box-shadow .25s,background-position .4s;
+  }
+  nav a.nav-sokal-jour:hover{color:#fff;transform:translateY(-1px) scale(1.04);background-position:100% 0;box-shadow:0 0 20px rgba(255,10,22,.8),0 0 30px rgba(0,180,255,.7);}
+  nav a.nav-sokal-jour .nsj-titre{font-weight:900;letter-spacing:.06em;}
+  nav a.nav-sokal-jour .nsj-sous{font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.92;}
+  @media (max-width:640px){nav a.nav-sokal-jour{padding:6px 13px 7px;}}
 
   /* ---------- HERO ---------- */
   .hero{
@@ -1696,6 +1708,7 @@
     <a href="#album">Album</a>
     <a href="#flashs">Flashs</a>
     <a href="#contact">Contact</a>
+    <a class="nav-sokal-jour" href="#sokals" title="Les Sokal du jour — vidéo humoristique"><span class="nsj-titre">🎬 Les Sokal du jour</span><span class="nsj-sous">vidéo humoristique</span></a>
   </div>
 </nav>
 
