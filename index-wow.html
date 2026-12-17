@@ -2459,12 +2459,12 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre de Sokal publiés">✨ <span class="chiffre" id="sokalCompteurNombre">91</span> Sokal</div>
+  <div class="compteur-flashs" aria-label="Nombre de Sokal publiés">✨ <span class="chiffre" id="sokalCompteurNombre">92</span> Sokal</div>
   <p class="intro">Revois tous les Sokal ! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici tous ceux déjà publiés, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 91 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 92 Sokal</span>
     </button>
   </div>
 
@@ -2472,7 +2472,24 @@ function copierLien(){
 
   <div class="sokal-grille" id="sokalGrille">
 
-            <article class="sokal-carte" data-type="matin">
+            <article class="sokal-carte" data-type="soir">
+        <div class="sokal-media"><span class="sokal-badge sokal-badge-soir">🌙 Sokal du soir</span><video src="video-chihuahua-geant-v3-soir-2026-12-16.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Peanut, le chihuahua géant"></video></div>
+      <div class="sokal-info">
+        <h3 class="sokal-titre">Peanut, le chihuahua géant</h3>
+        <p class="sokal-date">Publié le 17 décembre 2026</p>
+        <p class="sokal-texte">🌙 LE SOKAL DU SOIR 🌙<br>
+        Peanut, le chihuahua géant 😂<br>
+        « Je veux Peanut sur tout mon dos. En géant. »<br>
+        « Deux livres. Mais dans sa tête, c'est lui le boss. »<br>
+        Vous autres, géant comme dans sa tête, ou petit comme en vrai ? Dites-moi ça en commentaires !<br>
+        Ceci reste de l'humour, gang 😂 avec des petits points véridiques!<br>
+        https://cynthiaaudetg-cloud.github.io<br>
+        #SokalDuSoir #MamanSokal #SokalTattoo #TattooQuebec</p>
+        <span class="sokal-humour">Humour — Sokal du soir</span>
+      </div>
+    </article>
+
+<article class="sokal-carte" data-type="matin">
         <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="video-client-popeye-v4-2026-12-17.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Popeye, le marin aux épinards"></video></div>
       <div class="sokal-info">
         <h3 class="sokal-titre">Popeye, le marin aux épinards</h3>
@@ -4011,7 +4028,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 91 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 92 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
