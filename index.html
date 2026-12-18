@@ -2459,18 +2459,32 @@ function copierLien(){
 <section id="sokals" class="reveal">
   <div class="kicker">☕ Le matin · 🌙 Le soir</div>
   <h2 class="tattoo">Les Sokal du matin &amp; du soir</h2>
-  <div class="compteur-flashs" aria-label="Nombre de Sokal publiés">✨ <span class="chiffre" id="sokalCompteurNombre">93</span> Sokal</div>
+  <div class="compteur-flashs" aria-label="Nombre de Sokal publiés">✨ <span class="chiffre" id="sokalCompteurNombre">94</span> Sokal</div>
   <p class="intro">Revois tous les Sokal ! Chaque matin et chaque soir, une petite dose d'humour tattoo. Voici tous ceux déjà publiés, du 1er octobre à aujourd'hui.</p>
 
   <div class="sokal-toggle-wrap">
     <button type="button" class="btn btn-sokal sokal-toggle" id="sokalToggle" aria-expanded="false" aria-controls="sokalListe">
-      <span class="sokal-toggle-txt">✨ Voir les 93 Sokal</span>
+      <span class="sokal-toggle-txt">✨ Voir les 94 Sokal</span>
     </button>
   </div>
 
   <div class="sokal-liste" id="sokalListe" hidden>
 
-  <div class="sokal-grille" id="sokalGrille"><article class="sokal-carte"><div class="sokal-media"><span class="sokal-badge soir">🌙 Sokal du soir</span><img src="sokals/affiche-fourmi-dos-complet-2026-12-17.jpg" alt="Fourmi dos complet" loading="lazy"></div><h3>Fourmi dos complet</h3><p class="sokal-date">Publié le 17 décembre 2026</p><p class="sokal-texte">🌙 LE SOKAL DU SOIR 🌙<br>Tag ton ami qui veut un dos complet, mais qui a juste son après-midi de libre! Toi, tu le charges à l’heure ou à la fourmi? Ceci reste de l'humour, gang 😂 avec des petits points véridiques! https://cynthiaaudetg-cloud.github.io</p><a class="sokal-lien" href="https://www.facebook.com/photo.php?fbid=10164195996370863" target="_blank" rel="noopener">Voir sur Facebook ↗</a></article>
+  <div class="sokal-grille" id="sokalGrille"><article class="sokal-carte" data-type="matin">
+        <div class="sokal-media"><span class="sokal-badge sokal-badge-matin">☕ Sokal du matin</span><video src="video-client-langue-v2-2026-12-18.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Le client langue"></video></div>
+      <div class="sokal-info">
+        <h3 class="sokal-titre">Le client langue</h3>
+        <p class="sokal-date">Publié le 18 décembre 2026</p>
+        <p class="sokal-texte">☕ LE SOKAL DU MATIN ☕<br>
+        Le client langue 😂<br>
+        Ceci reste de l'humour, gang 😂 avec des petits points véridiques!<br>
+        https://cynthiaaudetg-cloud.github.io<br>
+        #SokalDuMatin #MamanSokal #SokalTattoo #TattooQuebec</p>
+        <span class="sokal-humour">Humour — Sokal du matin</span>
+      </div>
+    </article>
+
+            <article class="sokal-carte"><div class="sokal-media"><span class="sokal-badge soir">🌙 Sokal du soir</span><img src="sokals/affiche-fourmi-dos-complet-2026-12-17.jpg" alt="Fourmi dos complet" loading="lazy"></div><h3>Fourmi dos complet</h3><p class="sokal-date">Publié le 17 décembre 2026</p><p class="sokal-texte">🌙 LE SOKAL DU SOIR 🌙<br>Tag ton ami qui veut un dos complet, mais qui a juste son après-midi de libre! Toi, tu le charges à l’heure ou à la fourmi? Ceci reste de l'humour, gang 😂 avec des petits points véridiques! https://cynthiaaudetg-cloud.github.io</p><a class="sokal-lien" href="https://www.facebook.com/photo.php?fbid=10164195996370863" target="_blank" rel="noopener">Voir sur Facebook ↗</a></article>
 
             <article class="sokal-carte" data-type="soir">
         <div class="sokal-media"><span class="sokal-badge sokal-badge-soir">🌙 Sokal du soir</span><video src="video-chihuahua-geant-v3-soir-2026-12-16.mp4" autoplay muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block" aria-label="Peanut, le chihuahua géant"></video></div>
@@ -4027,7 +4041,7 @@ function copierLien(){
       } else {
         liste.classList.remove('ouvert');
         btn.setAttribute('aria-expanded', 'false');
-        if(txt) txt.textContent = '✨ Voir les 93 Sokal';
+        if(txt) txt.textContent = '✨ Voir les 94 Sokal';
         setTimeout(function(){ liste.hidden = true; }, 650);
       }
     });
